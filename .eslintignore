@@ -1,2 +1,4 @@
-node_modules
 .aws-sam
+node_modules
+coverage/*
+layers/*
